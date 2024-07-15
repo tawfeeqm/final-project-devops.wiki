@@ -22,4 +22,7 @@ This step will be executed in the build phase by running the playbook.
 
 # Manifests
 - Configure runner to use kubectl/eksctl.
-- Apply the manifests. 
+
+# Create the CI/CD file
+- Include all of the above.
+- Apply manifests.
