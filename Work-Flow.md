@@ -5,6 +5,8 @@
 - Subnets.
 - VPC
 - etc
+- The Pods will be using CoreDNS to communicate with each other. 
+- Cluster Autoscaler will be in charge of scaling the app up/down.
 
 It will be responsible for setting up the infrastructure, then we move to
 # Ansible
