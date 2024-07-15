@@ -1,9 +1,10 @@
-# Terrafrom
+# Terraform
 - Create cluster.
 - Node group
 - Security group.
 - Subnets.
 - VPC
+- etc
 
 It will be responsible for setting up the infrastructure, then we move to
 # Ansible
