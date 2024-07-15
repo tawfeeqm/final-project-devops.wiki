@@ -12,6 +12,7 @@ It will be responsible for setting up the infrastructure, then we move to
 - Set up cAdvisor.
 - Set up Prometheus.
 - Set up Grafana.
+
 This step will be executed in the build phase by running the playbook.
 
 # Sonarqube
